@@ -1,0 +1,15 @@
+﻿Project settings (Godot 4.7.2 C#)
+config_version=5
+
+[application]
+config/name="Ecos_IA_ArtLab"
+run/main_scene="res://scenes/prototypes/P1_Carrion.tscn"
+config/features=PackedStringArray("4.7", "C#", "Forward Plus")
+
+[dotnet]
+project/assembly_name="EcosIAArtLab"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"

@@ -1,0 +1,10 @@
+﻿.godot/
+.import/
+*.import
+.mono/
+bin/
+obj/
+*.user
+*.suo
+.vs/
+captures/*.avi
